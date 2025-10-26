@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
+import 'screens/mood_selection_screen.dart';
 
 void main() {
   runApp(const MoodTrackerApp());
@@ -13,8 +13,8 @@ class MoodTrackerApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Mood Tracker',
-      theme: ThemeData(primarySwatch: Colors.teal),
-      home: const HomeScreen(),
+      //theme: ThemeData(primarySwatch: Colors.teal),
+      home: const MoodSelectionScreen(),
     );
   }
 }
